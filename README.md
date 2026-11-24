@@ -8,7 +8,7 @@ Cada interfaz, clase, enum y record está en **su propio archivo**, y cada archi
 ## Estructura
 
 ```
-LogiMarket360.sln
+LogiMarket360.slnx
 src/
   LogiMarket.Domain          Entidades, reglas, State, Strategy, Composite, Iterator, Visitor,
                              Abstract Factory, Builder, Prototype, Memento, Template Method
