@@ -4,9 +4,6 @@ Solución en 5 proyectos con **Clean Architecture** y **23 patrones GoF** (más 
 Cada interfaz, clase, enum y record está en **su propio archivo**, y cada archivo empieza con un comentario que indica
 **qué patrón (o rol) usa y por qué**.
 
-> ⚠️ **Estado de verificación:** el código se escribió en un entorno sin SDK de .NET ni acceso a NuGet, por lo que
-> **no pude compilarlo ni ejecutar las pruebas allí**. Está revisado a mano, pero haz primero `dotnet build`
-> y pásame cualquier error del compilador para corregirlo.
 
 ## Estructura
 
