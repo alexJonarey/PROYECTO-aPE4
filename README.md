@@ -36,6 +36,9 @@ dotnet run --project src/LogiMarket.WinForms
 * La BD (`%LocalAppData%\LogiMarket360\logimarket.db`) se crea sola al iniciar: aplica migraciones y luego una
   **semilla idempotente**. Mientras no generes la migración usa `EnsureCreated` como respaldo (mismo esquema).
 * Comprobantes TXT: `%LocalAppData%\LogiMarket360\comprobantes`.
+* Comprobantes TXT: `%LocalAppData%\LogiMarket360\comprobantes`.
+  Caso de que no permitiera por permisos de windows ejecutar directo en la terminar copiando y pegando el contenido de `generar-migracion.ps1`
+* Comprobantes TXT: `%LocalAppData%\LogiMarket360\comprobantes`.
 * Usuarios de demostración (ficticios): `admin/Admin123*`, `ventas/Ventas123*`, `bodega/Bodega123*`, `consulta/Consulta123*`.
 * Datos semilla: P01 Mouse 20.00 (stock 8), P02 Teclado 30.00 (5), P03 Memoria 10.00 (20), P04, P05; KIT_OFICINA
   (P01+P02) y KIT_TELETRABAJO (KIT_OFICINA+P03 = 60.00); clientes Ana (VIP), Luis, Carmen.
