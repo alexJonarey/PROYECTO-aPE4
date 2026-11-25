@@ -1,3 +1,4 @@
+
 // PRUEBAS de catálogo/semilla: semilla idempotente, ciclos de kits rechazados por Application y snapshot de
 // precios en pedidos ya registrados.
 using LogiMarket.Application.Catalogo;
